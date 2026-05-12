@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Moyenne S4 ISIL</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="container">
+            <h1>S4 Calculator</h1>
+            <p class="subtitle">Computer Science • Semester 4</p>
+            
+            <table class="grades-table">
+                <thead>
+                    <tr>
+                        <th>Module</th>
+                        <th>TD</th>
+                        <th>TP</th>
+                        <th>Exam</th>
+                        <th>Coeff</th>
+                        <th>AVG</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Bases de Données 1</td>
+                        <td><input type="number" class="grade-input" data-module="bd1" data-type="td" placeholder="0" min="0" max="20"></td>
+                        <td><input type="number" class="grade-input" data-module="bd1" data-type="tp" placeholder="0" min="0" max="20"></td>
+                        <td><input type="number" class="grade-input" data-module="bd1" data-type="exam" placeholder="0" min="0" max="20"></td>
+                        <td>3</td>
+                        <td><span class="avg" data-module="bd1">-</span></td>
+                        <td><span class="status" data-module="bd1">-</span></td>
+                    </tr>
+                    <tr>
+                        <td>Génie Logiciel 1</td>
+                        <td><input type="number" class="grade-input" data-module="gl1" data-type="td" placeholder="0" min="0" max="20"></td>
+                        <td><span class="tp-dash">/</span></td>
+                        <td><input type="number" class="grade-input" data-module="gl1" data-type="exam" placeholder="0" min="0" max="20"></td>
+                        <td>3</td>
+                        <td><span class="avg" data-module="gl1">-</span></td>
+                        <td><span class="status" data-module="gl1">-</span></td>
+                    </tr>
+                    <tr>
+                        <td>Système d'Exploitation 1</td>
+                        <td><input type="number" class="grade-input" data-module="se1" data-type="td" placeholder="0" min="0" max="20"></td>
+                        <td><input type="number" class="grade-input" data-module="se1" data-type="tp" placeholder="0" min="0" max="20"></td>
+                        <td><input type="number" class="grade-input" data-module="se1" data-type="exam" placeholder="0" min="0" max="20"></td>
+                        <td>3</td>
+                        <td><span class="avg" data-module="se1">-</span></td>
+                        <td><span class="status" data-module="se1">-</span></td>
+                    </tr>
+                    <tr>
+                        <td>Architecture des Ordinateurs 2</td>
+                        <td><input type="number" class="grade-input" data-module="ao2" data-type="td" placeholder="0" min="0" max="20"></td>
+                        <td><input type="number" class="grade-input" data-module="ao2" data-type="tp" placeholder="0" min="0" max="20"></td>
+                        <td><input type="number" class="grade-input" data-module="ao2" data-type="exam" placeholder="0" min="0" max="20"></td>
+                        <td>3</td>
+                        <td><span class="avg" data-module="ao2">-</span></td>
+                        <td><span class="status" data-module="ao2">-</span></td>
+                    </tr>
+                    <tr>
+                        <td>Théorie des Graphes</td>
+                        <td><input type="number" class="grade-input" data-module="tg" data-type="td" placeholder="0" min="0" max="20"></td>
+                        <td><span class="tp-dash">/</span></td>
+                        <td><input type="number" class="grade-input" data-module="tg" data-type="exam" placeholder="0" min="0" max="20"></td>
+                        <td>2</td>
+                        <td><span class="avg" data-module="tg">-</span></td>
+                        <td><span class="status" data-module="tg">-</span></td>
+                    </tr>
+                    <tr>
+                        <td>Programmation Web</td>
+                        <td><input type="number" class="grade-input" data-module="pw" data-type="td" placeholder="0" min="0" max="20"></td>
+                        <td><input type="number" class="grade-input" data-module="pw" data-type="tp" placeholder="0" min="0" max="20"></td>
+                        <td><input type="number" class="grade-input" data-module="pw" data-type="exam" placeholder="0" min="0" max="20"></td>
+                        <td>3</td>
+                        <td><span class="avg" data-module="pw">-</span></td>
+                        <td><span class="status" data-module="pw">-</span></td>
+                    </tr>
+                    <tr>
+                        <td>Anglais</td>
+                        <td><input type="number" class="grade-input" data-module="en" data-type="td" placeholder="0" min="0" max="20"></td>
+                        <td><span class="tp-dash">/</span></td>
+                        <td><input type="number" class="grade-input" data-module="en" data-type="exam" placeholder="0" min="0" max="20"></td>
+                        <td>1</td>
+                        <td><span class="avg" data-module="en">-</span></td>
+                        <td><span class="status" data-module="en">-</span></td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="final-section">
+                <div class="final-grade">
+                    <span class="final-value"><span id="finalGrade">-</span><span class="out-of">/20</span></span>
+                    <span class="final-status" id="finalStatus">-</span>
+                </div>
+            </div>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>
